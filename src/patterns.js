@@ -71,4 +71,3 @@ const ERROR_PATTERNS = [
     ],
   },
 ];
- 
